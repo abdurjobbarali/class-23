@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --spacing-mContainer: 1270px; 
+    --color-bg: #6E026F;
+    --color-te: #b1ab65;
+
+   
+  --font-family: "Nunito", sans-serif; 
+
+}

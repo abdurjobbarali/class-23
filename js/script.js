@@ -27,27 +27,39 @@ let teamMember = ["A", " B","C", " D", "E", 5]
  ]
  console.log(teams[1] .name);
  console.log(teams[2] .name);
+//  =======================================================
  
- let teams = {
-    teamsOne:[
+ let teamsName = {
+    teamsOne:
         {
-            name: "jabber",
+            name: "emon",
             age: 23,
         },
-       ],
 
-   teamsTwo:[
+   teamsTwo:
         {
-            name: "jabber",
+            name: "jihad",
             age: 23,
         },
-    ],
  };
-   
- console.log(teams [One]);
- 
- 
-   
 
- console.log(teams[1]);
- 
+ console.log(teamsName.teamsOne);
+
+  console.log(teamsName.teamsTwo); 
+
+//   =====================================================
+
+function rony(){
+  let x = 5;
+  let y = 5; 
+  let z = x+y;
+  console.log(z);
+   
+}
+ rony();
+let x = () => {
+    let x = 10; 
+    console.log(x);
+    
+};
+x();
